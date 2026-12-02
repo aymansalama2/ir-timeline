@@ -1,0 +1,8 @@
+[project]
+name = "ir-timeline"
+version = "0.1.0"
+description = "Offline incident-response timeline builder for JSONL evidence"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["."]

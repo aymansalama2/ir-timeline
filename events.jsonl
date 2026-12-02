@@ -1,0 +1,3 @@
+{"timestamp":"2026-12-02T09:00:00Z","source":"identity","event":"login_failure","actor":"admin","host":"vpn-01","details":"invalid password"}
+{"timestamp":"2026-12-02T09:04:00Z","source":"endpoint","event":"process_start","actor":"admin","host":"ws-07","details":"powershell.exe"}
+{"timestamp":"2026-12-02T09:08:00Z","source":"network","event":"dns_query","actor":"admin","host":"ws-07","details":"updates.example.org"}
